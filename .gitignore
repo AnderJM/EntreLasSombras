@@ -1,0 +1,98 @@
+# ------------------------------------------------------------
+# Entre las Sombras — .gitignore (Unity 6)
+# ------------------------------------------------------------
+
+# Carpetas que Unity regenera al abrir el proyecto
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# Proyectos y cachés del IDE (Unity los regenera)
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# Builds y artefactos
+*.apk
+*.aab
+*.unitypackage
+*.app
+crashlytics-build.properties
+sysinfo.txt
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Credenciales y secretos
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.keystore
+*.jks
+credentials*.json
+secrets*.json
+
+# Python
+__pycache__/
+*.pyc
+
+# Blender: copias de seguridad automáticas
+*.blend1
+*.blend2
+
+# ------------------------------------------------------------
+# Herramientas locales, borradores y capturas (fuera del repo)
+# ------------------------------------------------------------
+/AgentScripts/
+/Screenshots/
+/canvas/
+/.ohmygame/
+/ohmygame.json
+
+# Restos de la plantilla URP que el juego no usa
+/Assets/TutorialInfo/
+/Assets/TutorialInfo.meta
+/Assets/Readme.asset
+/Assets/Readme.asset.meta
+/Assets/Scenes/SampleScene.unity
+/Assets/Scenes/SampleScene.unity.meta
+
+# Borrador de maquetación (no se lee desde código ni escenas)
+/Assets/EntreLasSombras/MainMenu/Art/layout.json
+/Assets/EntreLasSombras/MainMenu/Art/layout.json.meta
+
+# ArtSource: solo se versiona el .blend editable del protagonista con el rig.
+# Renders de prueba, versiones previas y datos intermedios se quedan en local.
+/ArtSource/*
+!/ArtSource/Characters/
+/ArtSource/Characters/*
+!/ArtSource/Characters/Chico/
+/ArtSource/Characters/Chico/*
+!/ArtSource/Characters/Chico/protagonista_base.blend
